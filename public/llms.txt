@@ -1,0 +1,37 @@
+# Dhananjaya Barik — Full Stack Java Developer
+
+> Personal portfolio of Dhananjaya Barik, an aspiring Full Stack Java Developer and Computer Science & Engineering graduate (2022–2026) based in Hyderabad, Telangana, India.
+
+## About
+- Name: Dhananjaya Barik
+- Role: Full Stack Java Developer
+- Location: Hyderabad, Telangana, India
+- Email: dhananjayabrk@gmail.com
+- Portfolio: https://dhananjayabarik.vercel.app/
+- Education:
+  - B.Tech in Computer Science Engineering (CSE), Biju Patnaik University of Technology (BPUT), Odisha (2022–2026) — CGPA: 7.76/10
+  - Full Stack Java Development Certification, Naresh i Technologies, Hyderabad (2026)
+
+## Technical Skills
+- Programming Languages: Java (Core Java, OOPs), JavaScript
+- Frameworks & Java Tech: Spring Core, Spring MVC, Spring Boot, Spring Data JPA, Spring Security & JWT, Spring JDBC, Hibernate, JDBC, Advanced Java, Servlets, JSP, Logger / Java Logging
+- Web & Frontend: HTML5, CSS3, React.js, Bootstrap
+- Databases: Oracle SQL, MySQL
+- DevOps & Containers: Docker
+- Tools & IDEs: GitHub, VS Code, Eclipse, IntelliJ IDEA
+- Core Concepts: OOP, Exception Handling, Collections Framework, MVC Architecture, Microservices Architecture
+
+## Featured Projects
+- Online Product Management System: Web-based product management system with separate Admin and Customer login and registration modules, built using Java, Servlets, JSP, JDBC, Oracle SQL, HTML, CSS, JavaScript, and Bootstrap, and containerized/deployed using Docker and Render.
+- Developer Portfolio: Responsive personal portfolio web application deployed on Vercel at https://dhananjayabarik.vercel.app/.
+
+## All Social & Coding Profiles
+- LinkedIn: https://www.linkedin.com/in/dhananjaya-barik/
+- GitHub: https://github.com/Dhananjaya-Dev
+- Instagram: https://www.instagram.com/dhananjaya_dev_/
+- X (Twitter): https://x.com/DhananjayaDev
+- Facebook: https://www.facebook.com/dhananjayabarik.dev
+- LeetCode: https://leetcode.com/u/Dhananjaya-Dev/
+- GeeksforGeeks: https://www.geeksforgeeks.org/profile/dhananjayabarik
+- HackerRank: https://www.hackerrank.com/profile/dhananjay_dev_
+- CodeChef: https://www.codechef.com/users/dhananjaya_dev
